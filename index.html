@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="xbgst — Grok-native godspeed hub. Judge → specialists (host 16) → sekhmet L3 (64)." />
+  <title>xbgst · Grok-native godspeed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav" id="top">
+    <div class="nav-inner">
+      <a class="brand" href="#top">xbgst <span>godspeed</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#what">What</a>
+        <a href="#stack">Stack</a>
+        <a href="#concurrency">Concurrency</a>
+        <a href="#repos">Repos</a>
+        <a class="btn btn-ghost" href="https://github.com/VeigaPunk/xbrd-grok" rel="noopener noreferrer" target="_blank">GitHub</a>
+      </nav>
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" hidden aria-label="Mobile">
+      <a href="#what">What</a>
+      <a href="#stack">Stack</a>
+      <a href="#concurrency">Concurrency</a>
+      <a href="#repos">Repos</a>
+      <a href="https://github.com/VeigaPunk/xbrd-grok" rel="noopener noreferrer" target="_blank">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="status-pill">
+          <span class="dot" aria-hidden="true"></span>
+          <span class="mono">2026-08-05</span>
+          <span class="dim">·</span>
+          <span>MVP hub live</span>
+        </div>
+        <h1>xbgst <span class="muted">· Grok-native godspeed</span></h1>
+        <p class="lede">
+          Static hub for the Grok Build / xbreed stack — judge, specialists, livepatch, and
+          Sekhmet L3 swarm. Name axes, iterate cheap in parallel, keep Pareto-improving moves.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#repos">Explore repos →</a>
+          <a class="btn btn-secondary" href="#concurrency">Host 16 · L3 64</a>
+          <a class="btn btn-text" href="https://ds4cc.com" rel="noopener noreferrer" target="_blank">ds4cc product →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="what" class="section">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">What / why</p>
+          <h2>The Grok-native orchestration surface</h2>
+          <div class="prose">
+            <p>
+              <strong>xbgst</strong> is the judge: it scores and routes work across specialist
+              subagents, then fans heavy parallel execution into <strong>sekhmet</strong> L3
+              (xbrd-spark substrate). Two concurrency planes stay deliberately separate.
+            </p>
+            <ul class="bullets">
+              <li>
+                <strong>Host specialists</strong> — Grok Build subagent concurrency default
+                <code>16</code> (<code>max_concurrent</code> / <code>GROK_SUBAGENTS_MAX_CONCURRENT</code>).
+              </li>
+              <li>
+                <strong>L3 sekhmet</strong> — swarm default <code class="ok">64</code> jobs
+                (<code>XBRD_SPARK_JOBS=64</code>, <code>sekhmet swarm -j 64</code>).
+              </li>
+            </ul>
+            <p>
+              Livepatch keeps the host CLI hot; marketplace packages install the stack;
+              tmux-orch holds the sekhmet session. External product surface: <strong>ds4cc</strong>.
+            </p>
+          </div>
+        </div>
+        <aside class="panel">
+          <p class="eyebrow">Evaluation axes</p>
+          <ul class="axis-grid">
+            <li>site freshness</li>
+            <li>clarity</li>
+            <li>consistency</li>
+            <li>ship readiness</li>
+          </ul>
+          <blockquote>
+            <strong>Godspeed:</strong> name axes, iterate cheap in parallel, keep Pareto-improving
+            moves, let the frontier walk itself.
+          </blockquote>
+        </aside>
+      </div>
+    </section>
+
+    <section id="stack" class="section">
+      <div class="wrap">
+        <p class="eyebrow">Pipeline</p>
+        <h2>Judge → specialists → swarm</h2>
+        <p class="section-lede">
+          Four layers, one direction of travel. Concurrency planes stay independent so host
+          specialists and L3 workers never compete for the same cap.
+        </p>
+        <ol class="pipeline">
+          <li>
+            <span class="step mono">01</span>
+            <h3 class="mono">xbgst judge</h3>
+            <p class="role">route / score / gate</p>
+            <p>Orchestration surface that scores work and routes to specialists.</p>
+          </li>
+          <li>
+            <span class="step mono">02</span>
+            <h3 class="mono">specialists</h3>
+            <p class="role">host subagents</p>
+            <p>Grok Build sibling specialists — default max concurrent 16.</p>
+          </li>
+          <li>
+            <span class="step mono">03</span>
+            <h3 class="mono">sekhmet L3</h3>
+            <p class="role">xbrd-spark swarm</p>
+            <p>Heavy parallel fan-out — default −j 64 swarm jobs.</p>
+          </li>
+          <li>
+            <span class="step mono">04</span>
+            <h3 class="mono">tmux-orch</h3>
+            <p class="role">session substrate</p>
+            <p>Protected sekhmet session — ensure, attach, never kill session 0.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="concurrency" class="section">
+      <div class="wrap">
+        <p class="eyebrow">Concurrency</p>
+        <h2>Host 16 vs L3 64</h2>
+        <p class="section-lede">
+          Two independent planes. Host specialists run beside the parent session; sekhmet L3
+          scales swarm jobs on its own substrate.
+        </p>
+        <div class="compare">
+          <article class="metric host">
+            <p class="eyebrow">Host · Grok Build</p>
+            <p class="num mono">16</p>
+            <p class="metric-title">Sibling specialist subagents</p>
+            <p>
+              Per parent session. Not Codex thread caps. Not L3 workers. Controlled by
+              <code>max_concurrent</code> / <code>GROK_SUBAGENTS_MAX_CONCURRENT</code>.
+            </p>
+          </article>
+          <article class="metric l3">
+            <p class="eyebrow">L3 · sekhmet</p>
+            <p class="num mono ok">64</p>
+            <p class="metric-title">xbrd-spark swarm jobs</p>
+            <p>
+              Independent of host 16. Source <code>~/.xbgst/env.l3-sekhmet.sh</code>.
+              Invoke with <code>sekhmet swarm -j 64</code>.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="repos" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Ecosystem</p>
+            <h2>Repos & surfaces</h2>
+            <p class="section-lede">
+              Install path, host surface, L3 substrate, product marketplace, and ops tooling —
+              one map of the stack.
+            </p>
+          </div>
+          <a class="btn btn-secondary" href="https://github.com/VeigaPunk" rel="noopener noreferrer" target="_blank">VeigaPunk on GitHub →</a>
+        </div>
+        <ul class="repo-grid">
+          <li>
+            <span class="tag">Host</span>
+            <a class="repo mono" href="https://github.com/VeigaPunk/xbrd-grok" rel="noopener noreferrer" target="_blank">VeigaPunk/xbrd-grok</a>
+            <p>Core xbrd / xbgst Grok host surface (or install via marketplace xbgst-stack).</p>
+          </li>
+          <li>
+            <span class="tag">Install</span>
+            <a class="repo mono" href="https://github.com/VeigaPunk/grok-marketplace" rel="noopener noreferrer" target="_blank">VeigaPunk/grok-marketplace</a>
+            <p>Marketplace packages — install path for <strong>xbgst-stack</strong>.</p>
+          </li>
+          <li>
+            <span class="tag">Ops</span>
+            <a class="repo mono" href="https://github.com/VeigaPunk/grok-build-livepatch" rel="noopener noreferrer" target="_blank">VeigaPunk/grok-build-livepatch</a>
+            <p>Livepatch for Grok Build host CLI — hot path updates without full reinstall.</p>
+          </li>
+          <li>
+            <span class="tag">L3</span>
+            <a class="repo mono" href="https://github.com/VeigaPunk/xbrd-spark" rel="noopener noreferrer" target="_blank">VeigaPunk/xbrd-spark</a>
+            <p>Sekhmet L3 spark substrate — swarm runners and xbgst-l3-orch (−j 64).</p>
+          </li>
+          <li>
+            <span class="tag">L3</span>
+            <a class="repo mono" href="https://github.com/VeigaPunk/sekhmet-l3" rel="noopener noreferrer" target="_blank">VeigaPunk/sekhmet-l3</a>
+            <p>Public L3 usage + GATE evidence pack — luna + service_tier=fast, j=64.</p>
+          </li>
+          <li>
+            <div class="repo-top">
+              <span class="tag">Product</span>
+              <a class="ext" href="https://ds4cc.com" rel="noopener noreferrer" target="_blank">ds4cc.com ↗</a>
+            </div>
+            <a class="repo mono" href="https://github.com/VeigaPunk/ds4cc-marketplace" rel="noopener noreferrer" target="_blank">VeigaPunk/ds4cc-marketplace</a>
+            <p>ds4cc product marketplace + public site.</p>
+          </li>
+          <li>
+            <span class="tag">Ops</span>
+            <a class="repo mono" href="https://github.com/VeigaPunk/tmux-orch" rel="noopener noreferrer" target="_blank">VeigaPunk/tmux-orch</a>
+            <p>tmux orchestration — ensure/attach protected sekhmet session (do not kill session 0).</p>
+          </li>
+          <li>
+            <span class="tag">Toolkit</span>
+            <a class="repo mono" href="https://github.com/VeigaPunk/xbrd-sol-ultra" rel="noopener noreferrer" target="_blank">VeigaPunk/xbrd-sol-ultra</a>
+            <p>xbrd sol-ultra toolkit.</p>
+          </li>
+          <li>
+            <span class="tag">Routing</span>
+            <a class="repo mono" href="https://github.com/VeigaPunk/xbrd-selector" rel="noopener noreferrer" target="_blank">VeigaPunk/xbrd-selector</a>
+            <p>xbrd selector — routing / selection helpers.</p>
+          </li>
+          <li>
+            <div class="repo-top">
+              <span class="tag">Hub</span>
+              <a class="ext" href="https://veigapunk.github.io/xbgst-site/" rel="noopener noreferrer" target="_blank">Pages ↗</a>
+            </div>
+            <a class="repo mono" href="https://github.com/VeigaPunk/xbgst-site" rel="noopener noreferrer" target="_blank">VeigaPunk/xbgst-site</a>
+            <p>This hub — polished surface for the stack.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="brand-plain">xbgst</p>
+        <p class="muted-sm">Polished hub · GitHub Pages + Vercel-ready source</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/VeigaPunk/xbgst-site" rel="noopener noreferrer" target="_blank">Source</a>
+        <a href="https://ds4cc.com" rel="noopener noreferrer" target="_blank">ds4cc</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("navToggle");
+      var panel = document.getElementById("mobileNav");
+      if (!btn || !panel) return;
+      btn.addEventListener("click", function () {
+        var open = panel.hasAttribute("hidden");
+        if (open) {
+          panel.removeAttribute("hidden");
+          btn.setAttribute("aria-expanded", "true");
+          btn.setAttribute("aria-label", "Close menu");
+        } else {
+          panel.setAttribute("hidden", "");
+          btn.setAttribute("aria-expanded", "false");
+          btn.setAttribute("aria-label", "Open menu");
+        }
+      });
+      panel.querySelectorAll("a").forEach(function (a) {
+        a.addEventListener("click", function () {
+          panel.setAttribute("hidden", "");
+          btn.setAttribute("aria-expanded", "false");
+          btn.setAttribute("aria-label", "Open menu");
+        });
+      });
+      window.addEventListener("scroll", function () {
+        document.querySelector(".nav").classList.toggle("scrolled", window.scrollY > 12);
+      }, { passive: true });
+    })();
+  </script>
+</body>
+</html>
