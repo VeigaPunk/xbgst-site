@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://veigapunk.github.io/xbgst-site/sitemap.xml

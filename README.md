@@ -1,32 +1,34 @@
 # xbgst · Grok-native godspeed
 
-Polished hub for the Grok Build / xbreed stack: judge, specialists, livepatch, and Sekhmet L3 swarm.
+Polished static hub for the Grok Build / xbreed stack: judge, specialists, livepatch, and Sekhmet L3 swarm.
 
 ## Live
 
 - **GitHub Pages:** https://veigapunk.github.io/xbgst-site/
 - **Source:** https://github.com/VeigaPunk/xbgst-site
 
-## Surfaces
+## Surface
+
+Single static surface — no build step:
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` + `style.css` | Static hub (GitHub Pages) |
-| `src/` | React / TanStack Start app (Vercel-ready) |
+| `index.html` + `style.css` | The hub (served by GitHub Pages and Vercel-ready) |
+| `icon.svg` / `site.webmanifest` | Favicon + PWA manifest |
+| `og-card.png` / `og-card.svg` | Social card (PNG rendered from the SVG source) |
+| `sitemap.xml` / `robots.txt` | Crawl metadata |
 
-## Local (React app)
+## Local preview
 
 ```bash
-npm install
-npm run dev      # 0.0.0.0:8080
-npm run build
-npm run typecheck
+python3 -m http.server 8080
+# open http://127.0.0.1:8080/
 ```
 
 ## Deploy
 
-- **GitHub Pages** — push to `main`; static files at repo root are served automatically.
-- **Vercel** — import this repo (or `vercel --prod` with a linked project). Build uses Nitro `vercel` preset via `npm run build`.
+- **GitHub Pages** — push to `main`; `.github/workflows/pages.yml` uploads the repo root as the Pages artifact.
+- **Vercel** — import the repo as a static project (no build command); `vercel.json` applies security headers.
 
 ## Stack map
 

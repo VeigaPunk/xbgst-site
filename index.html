@@ -3,14 +3,38 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="xbgst — Grok-native godspeed hub. Judge → specialists (host 16) → sekhmet L3 (64)." />
+  <meta name="description" content="xbgst — Grok-native godspeed hub. Judge → specialists (host 16) → sekhmet L3 (64). Stack for Grok Build orchestration." />
   <title>xbgst · Grok-native godspeed</title>
+  <link rel="canonical" href="https://veigapunk.github.io/xbgst-site/" />
+  <meta property="og:title" content="xbgst · Grok-native godspeed" />
+  <meta property="og:description" content="xbgst — Grok-native godspeed hub. Judge → specialists (host 16) → sekhmet L3 (64). Stack for Grok Build orchestration." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://veigapunk.github.io/xbgst-site/" />
+  <meta property="og:site_name" content="xbgst" />
+  <meta property="og:image" content="https://veigapunk.github.io/xbgst-site/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="xbgst godspeed hub — judge, specialists, sekhmet L3 swarm" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="xbgst · Grok-native godspeed" />
+  <meta name="twitter:description" content="xbgst — Grok-native godspeed hub. Judge → specialists (host 16) → sekhmet L3 (64). Stack for Grok Build orchestration." />
+  <meta name="twitter:image" content="https://veigapunk.github.io/xbgst-site/og-card.png" />
+  <meta name="twitter:image:alt" content="xbgst godspeed hub — judge, specialists, sekhmet L3 swarm" />
+  <meta name="theme-color" content="#09090b" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="manifest" href="site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+  </noscript>
+  <link rel="preload" as="style" href="style.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
   <header class="nav" id="top">
     <div class="nav-inner">
       <a class="brand" href="#top">xbgst <span>godspeed</span></a>
@@ -19,10 +43,10 @@
         <a href="#stack">Stack</a>
         <a href="#concurrency">Concurrency</a>
         <a href="#repos">Repos</a>
-        <a class="btn btn-ghost" href="https://github.com/VeigaPunk/xbrd-grok" rel="noopener noreferrer" target="_blank">GitHub</a>
+        <a class="btn btn-ghost" href="https://github.com/VeigaPunk/xbrd-grok" rel="noopener noreferrer" target="_blank">GitHub<span class="visually-hidden"> (opens in new tab)</span></a>
       </nav>
       <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
-        <span></span><span></span>
+        <span></span><span></span><span></span>
       </button>
     </div>
     <nav class="mobile-nav" id="mobileNav" hidden aria-label="Mobile">
@@ -30,19 +54,20 @@
       <a href="#stack">Stack</a>
       <a href="#concurrency">Concurrency</a>
       <a href="#repos">Repos</a>
-      <a href="https://github.com/VeigaPunk/xbrd-grok" rel="noopener noreferrer" target="_blank">GitHub</a>
+      <a href="https://github.com/VeigaPunk/xbrd-grok" rel="noopener noreferrer" target="_blank">GitHub<span class="visually-hidden"> (opens in new tab)</span></a>
     </nav>
+    <div class="nav-backdrop" id="navBackdrop" hidden></div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="hero-grid" aria-hidden="true"></div>
       <div class="wrap">
         <div class="status-pill">
           <span class="dot" aria-hidden="true"></span>
-          <span class="mono">2026-08-05</span>
+          <span class="mono">2026-08-25</span>
           <span class="dim">·</span>
-          <span>MVP hub live</span>
+          <span>Hub live</span>
         </div>
         <h1>xbgst <span class="muted">· Grok-native godspeed</span></h1>
         <p class="lede">
@@ -52,7 +77,7 @@
         <div class="cta-row">
           <a class="btn btn-primary" href="#repos">Explore repos →</a>
           <a class="btn btn-secondary" href="#concurrency">Host 16 · L3 64</a>
-          <a class="btn btn-text" href="https://ds4cc.com" rel="noopener noreferrer" target="_blank">ds4cc product →</a>
+          <a class="btn btn-text" href="https://ds4cc.com" rel="noopener noreferrer" target="_blank">ds4cc product →<span class="visually-hidden"> (opens in new tab)</span></a>
         </div>
       </div>
     </section>
@@ -84,8 +109,8 @@
             </p>
           </div>
         </div>
-        <aside class="panel">
-          <p class="eyebrow">Evaluation axes</p>
+        <aside class="panel" aria-labelledby="axes-title">
+          <p class="eyebrow" id="axes-title">Evaluation axes</p>
           <ul class="axis-grid">
             <li>site freshness</li>
             <li>clarity</li>
@@ -179,63 +204,63 @@
               one map of the stack.
             </p>
           </div>
-          <a class="btn btn-secondary" href="https://github.com/VeigaPunk" rel="noopener noreferrer" target="_blank">VeigaPunk on GitHub →</a>
+          <a class="btn btn-secondary" href="https://github.com/VeigaPunk" rel="noopener noreferrer" target="_blank">VeigaPunk on GitHub →<span class="visually-hidden"> (opens in new tab)</span></a>
         </div>
         <ul class="repo-grid">
           <li>
             <span class="tag">Host</span>
-            <a class="repo mono" href="https://github.com/VeigaPunk/xbrd-grok" rel="noopener noreferrer" target="_blank">VeigaPunk/xbrd-grok</a>
+            <a class="repo mono" href="https://github.com/VeigaPunk/xbrd-grok" rel="noopener noreferrer" target="_blank">VeigaPunk/xbrd-grok<span class="visually-hidden"> (opens in new tab)</span></a>
             <p>Core xbrd / xbgst Grok host surface (or install via marketplace xbgst-stack).</p>
           </li>
           <li>
             <span class="tag">Install</span>
-            <a class="repo mono" href="https://github.com/VeigaPunk/grok-marketplace" rel="noopener noreferrer" target="_blank">VeigaPunk/grok-marketplace</a>
+            <a class="repo mono" href="https://github.com/VeigaPunk/grok-marketplace" rel="noopener noreferrer" target="_blank">VeigaPunk/grok-marketplace<span class="visually-hidden"> (opens in new tab)</span></a>
             <p>Marketplace packages — install path for <strong>xbgst-stack</strong>.</p>
           </li>
           <li>
             <span class="tag">Ops</span>
-            <a class="repo mono" href="https://github.com/VeigaPunk/grok-build-livepatch" rel="noopener noreferrer" target="_blank">VeigaPunk/grok-build-livepatch</a>
+            <a class="repo mono" href="https://github.com/VeigaPunk/grok-build-livepatch" rel="noopener noreferrer" target="_blank">VeigaPunk/grok-build-livepatch<span class="visually-hidden"> (opens in new tab)</span></a>
             <p>Livepatch for Grok Build host CLI — hot path updates without full reinstall.</p>
           </li>
           <li>
             <span class="tag">L3</span>
-            <a class="repo mono" href="https://github.com/VeigaPunk/xbrd-spark" rel="noopener noreferrer" target="_blank">VeigaPunk/xbrd-spark</a>
+            <a class="repo mono" href="https://github.com/VeigaPunk/xbrd-spark" rel="noopener noreferrer" target="_blank">VeigaPunk/xbrd-spark<span class="visually-hidden"> (opens in new tab)</span></a>
             <p>Sekhmet L3 spark substrate — swarm runners and xbgst-l3-orch (−j 64).</p>
           </li>
           <li>
             <span class="tag">L3</span>
-            <a class="repo mono" href="https://github.com/VeigaPunk/sekhmet-l3" rel="noopener noreferrer" target="_blank">VeigaPunk/sekhmet-l3</a>
+            <a class="repo mono" href="https://github.com/VeigaPunk/sekhmet-l3" rel="noopener noreferrer" target="_blank">VeigaPunk/sekhmet-l3<span class="visually-hidden"> (opens in new tab)</span></a>
             <p>Public L3 usage + GATE evidence pack — luna + service_tier=fast, j=64.</p>
           </li>
           <li>
             <div class="repo-top">
               <span class="tag">Product</span>
-              <a class="ext" href="https://ds4cc.com" rel="noopener noreferrer" target="_blank">ds4cc.com ↗</a>
+              <a class="ext" href="https://ds4cc.com" rel="noopener noreferrer" target="_blank">ds4cc.com ↗<span class="visually-hidden"> (opens in new tab)</span></a>
             </div>
-            <a class="repo mono" href="https://github.com/VeigaPunk/ds4cc-marketplace" rel="noopener noreferrer" target="_blank">VeigaPunk/ds4cc-marketplace</a>
+            <a class="repo mono" href="https://github.com/VeigaPunk/ds4cc-marketplace" rel="noopener noreferrer" target="_blank">VeigaPunk/ds4cc-marketplace<span class="visually-hidden"> (opens in new tab)</span></a>
             <p>ds4cc product marketplace + public site.</p>
           </li>
           <li>
             <span class="tag">Ops</span>
-            <a class="repo mono" href="https://github.com/VeigaPunk/tmux-orch" rel="noopener noreferrer" target="_blank">VeigaPunk/tmux-orch</a>
+            <a class="repo mono" href="https://github.com/VeigaPunk/tmux-orch" rel="noopener noreferrer" target="_blank">VeigaPunk/tmux-orch<span class="visually-hidden"> (opens in new tab)</span></a>
             <p>tmux orchestration — ensure/attach protected sekhmet session (do not kill session 0).</p>
           </li>
           <li>
             <span class="tag">Toolkit</span>
-            <a class="repo mono" href="https://github.com/VeigaPunk/xbrd-sol-ultra" rel="noopener noreferrer" target="_blank">VeigaPunk/xbrd-sol-ultra</a>
+            <a class="repo mono" href="https://github.com/VeigaPunk/xbrd-sol-ultra" rel="noopener noreferrer" target="_blank">VeigaPunk/xbrd-sol-ultra<span class="visually-hidden"> (opens in new tab)</span></a>
             <p>xbrd sol-ultra toolkit.</p>
           </li>
           <li>
             <span class="tag">Routing</span>
-            <a class="repo mono" href="https://github.com/VeigaPunk/xbrd-selector" rel="noopener noreferrer" target="_blank">VeigaPunk/xbrd-selector</a>
+            <a class="repo mono" href="https://github.com/VeigaPunk/xbrd-selector" rel="noopener noreferrer" target="_blank">VeigaPunk/xbrd-selector<span class="visually-hidden"> (opens in new tab)</span></a>
             <p>xbrd selector — routing / selection helpers.</p>
           </li>
           <li>
             <div class="repo-top">
               <span class="tag">Hub</span>
-              <a class="ext" href="https://veigapunk.github.io/xbgst-site/" rel="noopener noreferrer" target="_blank">Pages ↗</a>
+              <a class="ext" href="https://veigapunk.github.io/xbgst-site/" rel="noopener noreferrer" target="_blank">Pages ↗<span class="visually-hidden"> (opens in new tab)</span></a>
             </div>
-            <a class="repo mono" href="https://github.com/VeigaPunk/xbgst-site" rel="noopener noreferrer" target="_blank">VeigaPunk/xbgst-site</a>
+            <a class="repo mono" href="https://github.com/VeigaPunk/xbgst-site" rel="noopener noreferrer" target="_blank">VeigaPunk/xbgst-site<span class="visually-hidden"> (opens in new tab)</span></a>
             <p>This hub — polished surface for the stack.</p>
           </li>
         </ul>
@@ -250,35 +275,58 @@
         <p class="muted-sm">Polished hub · GitHub Pages + Vercel-ready source</p>
       </div>
       <div class="footer-links">
-        <a href="https://github.com/VeigaPunk/xbgst-site" rel="noopener noreferrer" target="_blank">Source</a>
-        <a href="https://ds4cc.com" rel="noopener noreferrer" target="_blank">ds4cc</a>
+        <a href="https://github.com/VeigaPunk/xbgst-site" rel="noopener noreferrer" target="_blank">Source<span class="visually-hidden"> (opens in new tab)</span></a>
+        <a href="https://ds4cc.com" rel="noopener noreferrer" target="_blank">ds4cc<span class="visually-hidden"> (opens in new tab)</span></a>
       </div>
     </div>
   </footer>
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "xbgst · Grok-native godspeed",
+    "url": "https://veigapunk.github.io/xbgst-site/",
+    "description": "xbgst — Grok-native godspeed hub. Judge → specialists (host 16) → sekhmet L3 (64). Stack for Grok Build orchestration.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "VeigaPunk",
+      "url": "https://github.com/VeigaPunk"
+    }
+  }
+  </script>
   <script>
     (function () {
       var btn = document.getElementById("navToggle");
       var panel = document.getElementById("mobileNav");
+      var backdrop = document.getElementById("navBackdrop");
+      var firstLink = panel ? panel.querySelector("a") : null;
       if (!btn || !panel) return;
+      function closeNav() {
+        panel.setAttribute("hidden", "");
+        if (backdrop) backdrop.setAttribute("hidden", "");
+        btn.setAttribute("aria-expanded", "false");
+        btn.setAttribute("aria-label", "Open menu");
+      }
+      function openNav() {
+        panel.removeAttribute("hidden");
+        if (backdrop) backdrop.removeAttribute("hidden");
+        btn.setAttribute("aria-expanded", "true");
+        btn.setAttribute("aria-label", "Close menu");
+        if (firstLink) firstLink.focus();
+      }
       btn.addEventListener("click", function () {
-        var open = panel.hasAttribute("hidden");
-        if (open) {
-          panel.removeAttribute("hidden");
-          btn.setAttribute("aria-expanded", "true");
-          btn.setAttribute("aria-label", "Close menu");
-        } else {
-          panel.setAttribute("hidden", "");
-          btn.setAttribute("aria-expanded", "false");
-          btn.setAttribute("aria-label", "Open menu");
-        }
+        panel.hasAttribute("hidden") ? openNav() : closeNav();
       });
       panel.querySelectorAll("a").forEach(function (a) {
-        a.addEventListener("click", function () {
-          panel.setAttribute("hidden", "");
-          btn.setAttribute("aria-expanded", "false");
-          btn.setAttribute("aria-label", "Open menu");
-        });
+        a.addEventListener("click", closeNav);
+      });
+      if (backdrop) backdrop.addEventListener("click", closeNav);
+      window.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") closeNav();
+      });
+      window.addEventListener("resize", function () {
+        if (window.innerWidth >= 768) closeNav();
       });
       window.addEventListener("scroll", function () {
         document.querySelector(".nav").classList.toggle("scrolled", window.scrollY > 12);

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#f4f4f5" stroke-opacity="0.05"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#09090b"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="320" fill="url(#glow)"/>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace">
+    <rect x="80" y="72" rx="17" width="252" height="34" fill="#111114" stroke="#27272a"/>
+    <circle cx="102" cy="89" r="5" fill="#4ade80"/>
+    <text x="118" y="94" font-size="15" fill="#a1a1aa">2026-08-25 &#183; Hub live</text>
+  </g>
+
+  <text x="80" y="240" font-family="'Space Grotesk', sans-serif" font-size="88" font-weight="700" fill="#f4f4f5" letter-spacing="-2">xbgst</text>
+  <text x="80" y="300" font-family="'Space Grotesk', sans-serif" font-size="40" font-weight="500" fill="#a1a1aa">Grok-native godspeed hub</text>
+
+  <text x="80" y="372" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="26" fill="#93c5fd">judge &#8594; specialists (host 16) &#8594; sekhmet L3 (64)</text>
+
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18">
+    <rect x="80" y="440" rx="12" width="240" height="88" fill="#111114" stroke="#27272a"/>
+    <text x="104" y="478" fill="#94949c">01</text>
+    <text x="104" y="506" fill="#f4f4f5">xbgst judge</text>
+
+    <rect x="340" y="440" rx="12" width="240" height="88" fill="#111114" stroke="#27272a"/>
+    <text x="364" y="478" fill="#94949c">02</text>
+    <text x="364" y="506" fill="#f4f4f5">specialists &#215;16</text>
+
+    <rect x="600" y="440" rx="12" width="240" height="88" fill="#111114" stroke="#27272a"/>
+    <text x="624" y="478" fill="#94949c">03</text>
+    <text x="624" y="506" fill="#4ade80">sekhmet L3 &#215;64</text>
+
+    <rect x="860" y="440" rx="12" width="240" height="88" fill="#111114" stroke="#27272a"/>
+    <text x="884" y="478" fill="#94949c">04</text>
+    <text x="884" y="506" fill="#f4f4f5">tmux-orch</text>
+  </g>
+
+  <text x="80" y="586" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="20" fill="#94949c">veigapunk.github.io/xbgst-site</text>
+</svg>
