@@ -14,7 +14,7 @@ Single static surface — no build step:
 | Path | Purpose |
 | --- | --- |
 | `index.html` + `style.css` | The hub (served by GitHub Pages and Vercel-ready) |
-| `icon.svg` / `site.webmanifest` | Favicon + PWA manifest |
+| `icon.svg` / `apple-touch-icon.png` / `icon-192.png` / `icon-512.png` / `site.webmanifest` | Favicon, touch + PWA icons, manifest |
 | `og-card.png` / `og-card.svg` | Social card (PNG rendered from the SVG source) |
 | `sitemap.xml` / `robots.txt` | Crawl metadata |
 

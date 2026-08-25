@@ -22,6 +22,7 @@
   <meta name="twitter:image:alt" content="xbgst godspeed hub — judge, specialists, sekhmet L3 swarm" />
   <meta name="theme-color" content="#09090b" />
   <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="manifest" href="site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -30,8 +31,8 @@
   <noscript>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
   </noscript>
-  <link rel="preload" as="style" href="style.css" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="preload" as="style" href="style.css?v=20260825" />
+  <link rel="stylesheet" href="style.css?v=20260825" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -302,11 +303,12 @@
       var backdrop = document.getElementById("navBackdrop");
       var firstLink = panel ? panel.querySelector("a") : null;
       if (!btn || !panel) return;
-      function closeNav() {
+      function closeNav(restoreFocus) {
         panel.setAttribute("hidden", "");
         if (backdrop) backdrop.setAttribute("hidden", "");
         btn.setAttribute("aria-expanded", "false");
         btn.setAttribute("aria-label", "Open menu");
+        if (restoreFocus && panel.contains(document.activeElement)) btn.focus();
       }
       function openNav() {
         panel.removeAttribute("hidden");
@@ -316,14 +318,14 @@
         if (firstLink) firstLink.focus();
       }
       btn.addEventListener("click", function () {
-        panel.hasAttribute("hidden") ? openNav() : closeNav();
+        panel.hasAttribute("hidden") ? openNav() : closeNav(true);
       });
       panel.querySelectorAll("a").forEach(function (a) {
-        a.addEventListener("click", closeNav);
+        a.addEventListener("click", function () { closeNav(false); });
       });
-      if (backdrop) backdrop.addEventListener("click", closeNav);
+      if (backdrop) backdrop.addEventListener("click", function () { closeNav(true); });
       window.addEventListener("keydown", function (e) {
-        if (e.key === "Escape") closeNav();
+        if (e.key === "Escape") closeNav(true);
       });
       window.addEventListener("resize", function () {
         if (window.innerWidth >= 768) closeNav();
