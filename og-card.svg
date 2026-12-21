@@ -14,9 +14,9 @@
   <rect width="1200" height="320" fill="url(#glow)"/>
 
   <g font-family="ui-monospace, Menlo, Consolas, monospace">
-    <rect x="80" y="72" rx="17" width="252" height="34" fill="#111114" stroke="#27272a"/>
+    <rect x="80" y="72" rx="17" width="136" height="34" fill="#111114" stroke="#27272a"/>
     <circle cx="102" cy="89" r="5" fill="#4ade80"/>
-    <text x="118" y="94" font-size="15" fill="#a1a1aa">2026-08-25 &#183; Hub live</text>
+    <text x="118" y="94" font-size="15" fill="#a1a1aa">Hub live</text>
   </g>
 
   <text x="80" y="240" font-family="'Space Grotesk', sans-serif" font-size="88" font-weight="700" fill="#f4f4f5" letter-spacing="-2">xbgst</text>
